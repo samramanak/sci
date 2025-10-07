@@ -1,103 +1,78 @@
+"use client";
+import React from "react";
 import Image from "next/image";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <main className="min-h-screen bg-gradient-to-r from-blue-600 via-teal-500 to-green-400 text-white">
+      {/* Navbar */}
+      <nav className="flex justify-between items-center p-5 bg-blue-800 bg-opacity-80 shadow-lg">
+        <h1 className="text-3xl font-bold text-lime-300 animate-pulse">
+          Science & Innovation
+        </h1>
+        <div className="space-x-6 text-lg">
+          <a href="#home" className="hover:text-lime-200">Home</a>
+          <a href="#about" className="hover:text-lime-200">About</a>
+          <a href="#contact" className="hover:text-lime-200">Contact</a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+      </nav>
+
+      {/* Home */}
+      <section id="home" className="text-center py-20">
+        <h2 className="text-5xl font-extrabold mb-6 text-lime-200 animate-bounce">
+          Exploring Science & Innovation
+        </h2>
+        <p className="text-xl mb-6">Discover the power of creativity and technology.</p>
+        <div className="flex justify-center">
           <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+            src="/sn.jpg"
+            alt="Science Innovation"
+            width={500}
+            height={350}
+            className="rounded-2xl shadow-2xl border-4 border-white"
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        </div>
+        <h3 className="mt-8 text-4xl font-bold animate-pulse">
+          Created by <span className="text-yellow-300">Samra Manak</span>
+        </h3>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-20 px-10 bg-blue-900 bg-opacity-80">
+        <h2 className="text-4xl font-bold text-center text-lime-300 mb-10">About</h2>
+        <p className="text-lg text-center max-w-3xl mx-auto leading-relaxed">
+          Science and innovation are the driving forces behind modern development.
+          This project celebrates new discoveries and the people who dare to imagine the impossible.
+          <br /><br />
+          <span className="text-yellow-200 font-semibold">
+            I’m Samra Manak — a passionate learner who believes that creativity and knowledge can change the world!
+          </span>
+        </p>
+        <div className="flex justify-center mt-10">
           <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
+            src="/in.jpg"
+            alt="Innovation"
+            width={450}
+            height={300}
+            className="rounded-xl border-4 border-lime-200 shadow-xl"
           />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-20 px-10 bg-green-700 bg-opacity-70 text-center">
+        <h2 className="text-4xl font-bold text-yellow-300 mb-8">Contact Me</h2>
+        <p className="text-xl mb-4">Let’s connect and create something amazing together!</p>
+        <p className="text-lg">📧 Email: <span className="text-lime-200">samramanak52@gmail.com</span></p>
+        <p className="text-lg mb-6">📞 Phone: <span className="text-lime-200">03104157135</span></p>
+        <h3 className="text-3xl font-bold mt-8 animate-pulse">
+          — <span className="text-yellow-300">Samra Manak</span> —
+        </h3>
+      </section>
+
+      <footer className="text-center py-5 bg-blue-950">
+        <p>© 2025 Science & Innovation | Designed by Samra Manak</p>
       </footer>
-    </div>
+    </main>
   );
 }
